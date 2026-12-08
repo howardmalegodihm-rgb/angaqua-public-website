@@ -1,0 +1,1043 @@
+/* =========================================================
+   ANGAQUA HOME — FINAL IMAGE VERSION
+   ========================================================= */
+
+.angaqua-home {
+  --navy: #031321;
+  --blue: #087fd7;
+  --sky: #20b8f4;
+  --cream: #f6f2e8;
+  --ink: #092847;
+  --muted: #60717d;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* =========================================================
+   01 — HERO
+   ========================================================= */
+
+.aligned-home {
+  width: 100%;
+  background: #031321;
+}
+
+.aligned-hero {
+  position: relative;
+  min-height: 760px;
+  height: calc(100vh - 84px);
+  max-height: 1050px;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.aligned-background {
+  position: absolute;
+  inset: 0;
+  z-index: -5;
+
+  background-image: url("/01_home_hero.jpg");
+
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.aligned-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -4;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(3,19,33,.90) 0%,
+      rgba(3,19,33,.62) 35%,
+      rgba(3,19,33,.20) 70%,
+      rgba(3,19,33,.03) 100%
+    );
+}
+
+.aligned-light .aligned-overlay {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(246,242,232,.88) 0%,
+      rgba(246,242,232,.52) 38%,
+      rgba(246,242,232,.12) 75%,
+      rgba(246,242,232,.02) 100%
+    );
+}
+
+.aligned-theme-switch {
+  position: absolute;
+  top: 24px;
+  right: 6.5%;
+  z-index: 20;
+
+  display: flex;
+  gap: 3px;
+
+  padding: 4px;
+  border-radius: 999px;
+
+  background: rgba(3,19,33,.78);
+  border: 1px solid rgba(255,255,255,.25);
+  backdrop-filter: blur(12px);
+}
+
+.aligned-light .aligned-theme-switch {
+  background: rgba(255,255,255,.82);
+  border-color: rgba(9,40,71,.16);
+}
+
+.aligned-theme-switch button {
+  border: 0;
+  border-radius: 999px;
+  padding: 8px 12px;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+
+  background: transparent;
+  color: white;
+
+  font-size: 10px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.aligned-light .aligned-theme-switch button {
+  color: #123957;
+}
+
+.aligned-theme-switch button.chosen {
+  background: var(--blue);
+  color: white;
+}
+
+.aligned-copy {
+  position: relative;
+  z-index: 5;
+
+  width: min(650px,55vw);
+
+  padding:
+    125px
+    0
+    50px
+    7vw;
+}
+
+.aligned-eyebrow,
+.home-eyebrow {
+  margin-bottom: 18px;
+
+  color: var(--sky);
+
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.aligned-copy h1 {
+  margin: 0;
+
+  font-family:
+    "Playfair Display",
+    Georgia,
+    serif;
+
+  font-size: clamp(62px,6.6vw,94px);
+  line-height: .9;
+  letter-spacing: -3px;
+
+  color: white;
+}
+
+.aligned-light .aligned-copy h1 {
+  color: var(--ink);
+}
+
+.aligned-copy h1 span {
+  color: var(--sky);
+}
+
+.aligned-copy p {
+  max-width: 570px;
+
+  margin: 26px 0 0;
+
+  color: rgba(255,255,255,.9);
+
+  font-size: 18px;
+  line-height: 1.65;
+}
+
+.aligned-light .aligned-copy p {
+  color: #173d5d;
+}
+
+.aligned-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+
+  margin-top: 31px;
+}
+
+.aligned-primary,
+.aligned-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+  padding: 14px 22px;
+
+  border-radius: 28px;
+
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.aligned-primary {
+  background: var(--blue);
+  color: white;
+}
+
+.aligned-secondary {
+  border: 1px solid rgba(255,255,255,.75);
+  color: white;
+}
+
+.aligned-light .aligned-secondary {
+  border-color: #194e78;
+  color: #0a416d;
+}
+
+.aligned-proof {
+  display: flex;
+  margin-top: 42px;
+}
+
+.aligned-proof > div {
+  min-width: 135px;
+
+  padding: 0 22px;
+
+  display: grid;
+  grid-template-columns: 25px 1fr;
+  column-gap: 8px;
+
+  border-right: 1px solid rgba(255,255,255,.28);
+}
+
+.aligned-proof > div:first-child {
+  padding-left: 0;
+}
+
+.aligned-proof > div:last-child {
+  border-right: 0;
+}
+
+.aligned-proof svg {
+  grid-row: span 2;
+  color: var(--sky);
+}
+
+.aligned-proof strong {
+  color: white;
+  font-size: 13px;
+}
+
+.aligned-proof small {
+  color: rgba(255,255,255,.7);
+  font-size: 8px;
+}
+
+.aligned-light .aligned-proof strong {
+  color: var(--ink);
+}
+
+.aligned-light .aligned-proof small {
+  color: #536777;
+}
+
+.aligned-location {
+  position: absolute;
+
+  right: 5.5%;
+  top: 30%;
+
+  z-index: 5;
+
+  padding-left: 15px;
+
+  border-left: 1px solid rgba(255,255,255,.55);
+
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.aligned-light .aligned-location {
+  color: #123957;
+}
+
+.aligned-location span {
+  color: var(--sky);
+  font-size: 9px;
+}
+
+.aligned-location b {
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+.aligned-location small {
+  font-size: 7px;
+  letter-spacing: 1.5px;
+  opacity: .72;
+}
+
+.aligned-scroll {
+  position: absolute;
+
+  right: 6.5%;
+  bottom: 30px;
+
+  z-index: 5;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  color: white;
+
+  font-size: 8px;
+  letter-spacing: 2px;
+}
+
+.aligned-light .aligned-scroll {
+  color: var(--ink);
+}
+
+.aligned-scroll span {
+  width: 28px;
+  height: 1px;
+  background: currentColor;
+}
+
+/* =========================================================
+   02 — OUR WATER
+   ========================================================= */
+
+.home-origin {
+  position: relative;
+
+  min-height: 620px;
+
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+
+  background: var(--cream);
+}
+
+.home-origin-copy {
+  padding: 95px 7vw;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  position: relative;
+  z-index: 2;
+}
+
+.home-origin-copy h2,
+.home-range-copy h2,
+.home-responsibility-content h2,
+.home-business-content h2,
+.home-final h2 {
+
+  margin: 0 0 25px;
+
+  font-family:
+    "Playfair Display",
+    Georgia,
+    serif;
+
+  font-size: clamp(48px,5vw,70px);
+  line-height: 1;
+  letter-spacing: -2px;
+
+  color: var(--ink);
+}
+
+.home-origin-copy p,
+.home-range-copy p,
+.home-responsibility-content p,
+.home-business-content p {
+
+  max-width: 550px;
+
+  margin: 0 0 18px;
+
+  color: var(--muted);
+
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.home-text-link,
+.home-light-link {
+
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  width: max-content;
+
+  margin-top: 15px;
+
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.home-text-link {
+  color: var(--blue);
+}
+
+.home-light-link {
+  color: white;
+}
+
+/* ACTUAL IMAGE */
+.home-origin-image {
+
+  min-height: 620px;
+
+  position: relative;
+
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(3,19,33,.02),
+      rgba(3,19,33,.20)
+    ),
+    url("/02_our_water_landscape.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.home-image-caption {
+  position: absolute;
+
+  right: 5vw;
+  bottom: 40px;
+
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  text-shadow: 0 2px 15px rgba(0,0,0,.5);
+}
+
+.home-image-caption span {
+  font-size: 8px;
+  letter-spacing: 3px;
+}
+
+.home-image-caption b {
+  font-family: "Playfair Display",Georgia,serif;
+  font-size: 32px;
+}
+
+.home-image-caption small {
+  font-size: 8px;
+  letter-spacing: 2px;
+}
+
+/* =========================================================
+   03 — OUR PROMISE
+   ========================================================= */
+
+.home-promise {
+
+  position: relative;
+
+  min-height: 560px;
+
+  overflow: hidden;
+
+  background: var(--navy);
+
+  color: white;
+}
+
+.home-promise-image {
+
+  position: absolute;
+  inset: 0;
+
+  background-image:
+    linear-gradient(
+      90deg,
+      #031321 0%,
+      rgba(3,19,33,.94) 28%,
+      rgba(3,19,33,.55) 58%,
+      rgba(3,19,33,.10) 100%
+    ),
+    url("/03_water_texture.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.home-promise-content {
+
+  position: relative;
+  z-index: 2;
+
+  width: min(650px,60%);
+
+  padding: 90px 7vw;
+}
+
+.home-promise-content h2 {
+
+  margin: 0 0 22px;
+
+  font-family:
+    "Playfair Display",
+    Georgia,
+    serif;
+
+  font-size: clamp(52px,6vw,82px);
+
+  line-height: .94;
+
+  letter-spacing: -3px;
+}
+
+.home-promise-content h2 span {
+  color: var(--sky);
+}
+
+.home-promise-content p {
+
+  max-width: 570px;
+
+  color: #d8e5ec;
+
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.home-promise-line {
+
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  margin-top: 32px;
+
+  color: var(--sky);
+
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.home-promise-line i {
+
+  width: 35px;
+  height: 1px;
+
+  background: rgba(255,255,255,.3);
+}
+
+/* =========================================================
+   04 — PRODUCTS
+   ========================================================= */
+
+.home-range {
+
+  position: relative;
+
+  min-height: 650px;
+
+  overflow: hidden;
+
+  background: var(--cream);
+}
+
+.home-range-image {
+
+  position: absolute;
+  inset: 0;
+
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(246,242,232,.98) 0%,
+      rgba(246,242,232,.88) 30%,
+      rgba(246,242,232,.30) 57%,
+      rgba(246,242,232,.04) 100%
+    ),
+    url("/04_products_range.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.home-range-copy {
+
+  position: relative;
+  z-index: 2;
+
+  width: 48%;
+
+  padding: 100px 0 60px 7vw;
+}
+
+.home-range-list {
+
+  position: absolute;
+  z-index: 3;
+
+  right: 7vw;
+  top: 110px;
+
+  width: min(380px,36%);
+
+  border-top: 1px solid rgba(9,40,71,.25);
+}
+
+.home-range-row {
+
+  min-height: 78px;
+
+  display: grid;
+
+  grid-template-columns: 100px 1fr 20px;
+
+  align-items: center;
+
+  border-bottom: 1px solid rgba(9,40,71,.25);
+}
+
+.home-range-row strong {
+
+  font-family:
+    "Playfair Display",
+    Georgia,
+    serif;
+
+  font-size: 25px;
+
+  color: var(--ink);
+}
+
+.home-range-row span {
+
+  color: var(--muted);
+
+  font-size: 10px;
+
+  letter-spacing: 1.2px;
+
+  text-transform: uppercase;
+}
+
+.home-range-row svg {
+  color: var(--blue);
+}
+
+/* =========================================================
+   05 — SUSTAINABILITY
+   ========================================================= */
+
+.home-responsibility {
+
+  position: relative;
+
+  min-height: 610px;
+
+  overflow: hidden;
+
+  display: grid;
+
+  grid-template-columns: 1fr .75fr;
+
+  align-items: center;
+
+  background: var(--navy);
+
+  color: white;
+}
+
+.home-responsibility-image {
+
+  position: absolute;
+  inset: 0;
+
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(3,19,33,.96) 0%,
+      rgba(3,19,33,.84) 32%,
+      rgba(3,19,33,.34) 63%,
+      rgba(3,19,33,.08) 100%
+    ),
+    url("/05_sustainability_landscape.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.home-responsibility-content {
+
+  position: relative;
+  z-index: 2;
+
+  padding: 90px 7vw;
+}
+
+.home-responsibility-content h2 {
+  color: white;
+}
+
+.home-responsibility-content p {
+  color: #d2e0e8;
+}
+
+.home-responsibility-lines {
+
+  position: relative;
+  z-index: 2;
+
+  margin-right: 7vw;
+
+  border-top: 1px solid rgba(255,255,255,.25);
+}
+
+.home-responsibility-lines > div {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 16px;
+
+  padding: 24px 0;
+
+  border-bottom: 1px solid rgba(255,255,255,.25);
+}
+
+.home-responsibility-lines svg {
+  color: var(--sky);
+}
+
+.home-responsibility-lines span {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 5px;
+}
+
+.home-responsibility-lines b {
+  font-size: 14px;
+}
+
+.home-responsibility-lines small {
+
+  color: #93a9b6;
+
+  font-size: 9px;
+
+  letter-spacing: 1px;
+
+  text-transform: uppercase;
+}
+
+/* =========================================================
+   06 — FOR BUSINESS
+   ========================================================= */
+
+.home-business {
+
+  position: relative;
+
+  min-height: 560px;
+
+  overflow: hidden;
+
+  display: grid;
+
+  grid-template-columns: 1fr .65fr;
+
+  align-items: center;
+
+  background: white;
+}
+
+.home-business-image {
+
+  position: absolute;
+  inset: 0;
+
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(255,255,255,.96) 0%,
+      rgba(255,255,255,.76) 28%,
+      rgba(255,255,255,.12) 65%,
+      rgba(255,255,255,.02) 100%
+    ),
+    url("/06_business_dining.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.home-business-content {
+
+  position: relative;
+  z-index: 2;
+
+  padding: 90px 7vw;
+}
+
+.home-business-mark {
+
+  position: relative;
+  z-index: 2;
+
+  justify-self: center;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  color: var(--blue);
+}
+
+.home-business-mark span {
+
+  margin-top: 18px;
+
+  font-family:
+    "Playfair Display",
+    Georgia,
+    serif;
+
+  font-size: 36px;
+
+  color: var(--ink);
+
+  letter-spacing: 2px;
+}
+
+.home-business-mark small {
+
+  margin-top: 4px;
+
+  font-size: 8px;
+
+  letter-spacing: 4px;
+}
+
+/* =========================================================
+   FINAL CTA
+   ========================================================= */
+
+.home-final {
+
+  min-height: 330px;
+
+  padding: 70px 7vw;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 40px;
+
+  background: var(--cream);
+}
+
+.home-final-button {
+
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  padding: 16px 25px;
+
+  border-radius: 30px;
+
+  background: var(--blue);
+
+  color: white;
+
+  font-size: 12px;
+
+  font-weight: 700;
+}
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media(max-width:900px){
+
+  .aligned-copy {
+    width: 72vw;
+  }
+
+  .aligned-location {
+    display: none;
+  }
+
+  .home-origin {
+    grid-template-columns: 1fr;
+  }
+
+  .home-origin-image {
+    min-height: 430px;
+  }
+
+  .home-range-copy {
+    width: 58%;
+  }
+
+  .home-range-list {
+    width: 42%;
+    right: 4vw;
+  }
+
+  .home-responsibility {
+    grid-template-columns: 1fr;
+  }
+
+  .home-responsibility-lines {
+    margin: 0 7vw 70px;
+  }
+
+  .home-business {
+    grid-template-columns: 1fr;
+  }
+
+  .home-business-mark {
+    justify-self: start;
+    margin: 0 7vw 70px;
+  }
+}
+
+@media(max-width:650px){
+
+  .aligned-hero {
+    min-height: 700px;
+    height: calc(100vh - 76px);
+  }
+
+  .aligned-copy {
+    width: auto;
+    padding: 95px 24px 35px;
+  }
+
+  .aligned-copy h1 {
+    font-size: 57px;
+  }
+
+  .aligned-copy p {
+    font-size: 16px;
+  }
+
+  .aligned-proof {
+    margin-top: 30px;
+  }
+
+  .aligned-proof > div {
+    min-width: 0;
+    padding: 0 9px;
+    grid-template-columns: 1fr;
+  }
+
+  .aligned-proof > div:first-child {
+    padding-left: 0;
+  }
+
+  .aligned-proof small {
+    display: none;
+  }
+
+  .aligned-scroll {
+    left: 24px;
+    right: auto;
+  }
+
+  .home-origin-copy,
+  .home-range-copy,
+  .home-responsibility-content,
+  .home-business-content {
+    padding: 65px 24px;
+  }
+
+  .home-origin-image {
+    min-height: 360px;
+  }
+
+  .home-promise-content {
+    width: 100%;
+    padding: 65px 24px;
+  }
+
+  .home-range {
+    min-height: 760px;
+  }
+
+  .home-range-copy {
+    width: auto;
+  }
+
+  .home-range-list {
+    position: relative;
+    top: auto;
+    right: auto;
+    width: auto;
+    margin: 0 24px 50px;
+  }
+
+  .home-responsibility-lines {
+    margin: 0 24px 55px;
+  }
+
+  .home-final {
+    padding: 60px 24px;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

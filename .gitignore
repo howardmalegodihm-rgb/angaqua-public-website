@@ -1,0 +1,14 @@
+﻿node_modules/
+dist/
+backup_*/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+install-*.ps1
+README_ALIGNED_BUILD.txt
+restored-public-site-custom.css
+src/public-site.css.backup
+src/src_App.jsx
+src/src_public-site.css

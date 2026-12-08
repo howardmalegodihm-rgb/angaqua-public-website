@@ -1,0 +1,205 @@
+/*
+ * ANGAQUA — page image restoration
+ * Uses the original image files already stored in /public.
+ * This file adds image rules to the current React page class names;
+ * it does not replace page components, routes, forms or content.
+ */
+
+/* Shared inner-page hero treatment */
+.inner-hero {
+  min-height: 520px;
+  display: flex;
+  align-items: flex-end;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  color: #fff;
+  background-color: #031321;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.inner-hero-copy {
+  position: relative;
+  z-index: 1;
+  width: min(920px, 100%);
+  padding: 82px 7vw 76px;
+}
+
+.inner-hero .eyebrow {
+  color: #20b8f4;
+}
+
+.inner-hero h1 {
+  margin: 0 0 22px;
+  color: #fff;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(48px, 6vw, 78px);
+  line-height: 0.98;
+  letter-spacing: -1.8px;
+}
+
+.inner-hero h1 span {
+  color: #20b8f4;
+}
+
+.inner-hero p {
+  max-width: 680px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+/* OUR WATER — coastal source landscape */
+.inner-hero-water {
+  background-image:
+    linear-gradient(90deg, rgba(3, 19, 33, 0.88) 0%, rgba(3, 19, 33, 0.48) 52%, rgba(3, 19, 33, 0.12) 100%),
+    url("/02_our_water_landscape.jpg");
+}
+
+.water-process-image {
+  min-height: 470px;
+  background:
+    linear-gradient(135deg, rgba(3, 19, 33, 0.12), rgba(3, 19, 33, 0.02)),
+    url("/03_water_texture.jpg") center / cover no-repeat;
+}
+
+/* OUR STORY — original ANGAQUA bottle and coastal landscape */
+.inner-hero-about {
+  background-image:
+    linear-gradient(90deg, rgba(3, 19, 33, 0.88) 0%, rgba(3, 19, 33, 0.48) 52%, rgba(3, 19, 33, 0.10) 100%),
+    url("/01_home_hero.jpg");
+}
+
+.split-story {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: stretch;
+  gap: 0;
+}
+
+.story-image {
+  min-height: 480px;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.story-image-about {
+  background-image:
+    linear-gradient(120deg, rgba(3, 19, 33, 0.04), rgba(3, 19, 33, 0.20)),
+    url("/01_home_hero.jpg");
+}
+
+/* PRODUCTS — original ANGAQUA bottle range */
+.inner-hero-products {
+  background-image:
+    linear-gradient(90deg, rgba(3, 19, 33, 0.88) 0%, rgba(3, 19, 33, 0.45) 52%, rgba(3, 19, 33, 0.08) 100%),
+    url("/04_products_range.jpg");
+}
+
+.product-range-editorial {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: stretch;
+}
+
+.product-range-image {
+  min-height: 500px;
+  background: url("/04_products_range.jpg") center / cover no-repeat;
+}
+
+/* SUSTAINABILITY — original Eastern Cape coastal landscape */
+.inner-hero-sustainability {
+  background-image:
+    linear-gradient(90deg, rgba(3, 19, 33, 0.88) 0%, rgba(3, 19, 33, 0.43) 54%, rgba(3, 19, 33, 0.08) 100%),
+    url("/05_sustainability_landscape.jpg");
+}
+
+.sustain-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: stretch;
+}
+
+.sustain-image {
+  min-height: 440px;
+  background: url("/05_sustainability_landscape.jpg") center / cover no-repeat;
+}
+
+/* WHERE TO BUY — original business / hospitality photograph */
+.inner-hero-where {
+  background-image:
+    linear-gradient(90deg, rgba(3, 19, 33, 0.88) 0%, rgba(3, 19, 33, 0.48) 55%, rgba(3, 19, 33, 0.10) 100%),
+    url("/06_business_dining.jpg");
+}
+
+.where-map-art {
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 14px;
+  padding: 30px;
+  color: #fff;
+  background:
+    linear-gradient(0deg, rgba(3, 19, 33, 0.78), rgba(3, 19, 33, 0.08)),
+    url("/06_business_dining.jpg") center / cover no-repeat;
+}
+
+/* CONTACT — original water texture used as a clean supporting image */
+.inner-hero-contact {
+  background-image:
+    linear-gradient(90deg, rgba(3, 19, 33, 0.90) 0%, rgba(3, 19, 33, 0.55) 55%, rgba(3, 19, 33, 0.18) 100%),
+    url("/03_water_texture.jpg");
+}
+
+.contact-image {
+  min-height: 300px;
+  background:
+    linear-gradient(135deg, rgba(3, 19, 33, 0.10), rgba(3, 19, 33, 0.30)),
+    url("/03_water_texture.jpg") center / cover no-repeat;
+}
+
+/* Tablet and mobile image framing */
+@media (max-width: 760px) {
+  .inner-hero {
+    min-height: 470px;
+    background-position: center;
+  }
+
+  .inner-hero-copy {
+    padding: 58px 24px 54px;
+  }
+
+  .inner-hero h1 {
+    font-size: clamp(42px, 10vw, 58px);
+  }
+
+  .inner-hero p {
+    font-size: 16px;
+  }
+
+  .split-story,
+  .product-range-editorial,
+  .sustain-intro {
+    grid-template-columns: 1fr;
+  }
+
+  .story-image,
+  .water-process-image,
+  .product-range-image,
+  .sustain-image {
+    min-height: 340px;
+  }
+
+  .contact-image {
+    min-height: 240px;
+  }
+
+  .where-map-art {
+    min-height: 260px;
+  }
+}

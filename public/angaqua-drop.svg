@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 160" role="img" aria-labelledby="title desc">
+  <title id="title">ANGAQUA water drop</title>
+  <desc id="desc">A single blue outlined water droplet.</desc>
+  <path d="M64 8 C56 25 22 62 22 96 C22 121 40.8 141 64 141 C87.2 141 106 121 106 96 C106 62 72 25 64 8 Z"
+        fill="none" stroke="#27AEE4" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

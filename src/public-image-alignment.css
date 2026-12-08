@@ -1,0 +1,252 @@
+/* =========================================================
+   ANGAQUA PUBLIC PORTAL — IMAGE ALIGNMENT
+   Place this file at:
+   public-portal/src/public-image-alignment.css
+
+   Images expected in:
+   public-portal/public/
+
+   01_home_hero.jpg
+   02_our_water_landscape.jpg
+   03_water_texture.jpg
+   04_products_range.jpg
+   05_sustainability_landscape.jpg
+   06_business_dining.jpg
+   ========================================================= */
+
+/* ---------------------------------------------------------
+   HOME — HERO
+   --------------------------------------------------------- */
+.home-hero {
+  position: relative;
+  overflow: hidden;
+  background: #031321;
+}
+
+.home-hero-bg {
+  background-image: url("/01_home_hero.jpg") !important;
+  background-position: center center !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+}
+
+/* Keep the left side readable while leaving the bottle visible */
+.home-hero-overlay {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(3,19,33,.94) 0%,
+      rgba(3,19,33,.76) 28%,
+      rgba(3,19,33,.32) 58%,
+      rgba(3,19,33,.05) 100%
+    ) !important;
+}
+
+/* ---------------------------------------------------------
+   HOME — OUR WATER / ORIGIN
+   --------------------------------------------------------- */
+.origin-image {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(3,19,33,.04),
+      rgba(3,19,33,.08)
+    ),
+    url("/02_our_water_landscape.jpg") center center / cover no-repeat !important;
+}
+
+/* ---------------------------------------------------------
+   HOME — OUR PROMISE
+   --------------------------------------------------------- */
+.promise-section {
+  position: relative;
+  overflow: hidden;
+  background: #031321 !important;
+}
+
+.promise-water {
+  background-image: url("/03_water_texture.jpg") !important;
+  background-position: center center !important;
+  background-size: cover !important;
+  opacity: .72 !important;
+  mix-blend-mode: screen !important;
+  transform: none !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  width: 64% !important;
+  height: 100% !important;
+}
+
+/* Dark fade keeps the text readable */
+.promise-section::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(
+      90deg,
+      #031321 0%,
+      rgba(3,19,33,.96) 34%,
+      rgba(3,19,33,.28) 65%,
+      rgba(3,19,33,.04) 100%
+    );
+  z-index: 1;
+}
+
+.promise-section > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* ---------------------------------------------------------
+   HOME — OUR RANGE
+   --------------------------------------------------------- */
+.range-section {
+  position: relative;
+  overflow: hidden;
+  min-height: 610px;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(246,242,232,.98) 0%,
+      rgba(246,242,232,.90) 32%,
+      rgba(246,242,232,.20) 58%,
+      rgba(246,242,232,.02) 100%
+    ),
+    url("/04_products_range.jpg") center center / cover no-repeat !important;
+}
+
+/*
+   The generated range image already contains the complete
+   five-product lineup. Hide the old individual bottle images
+   so they do not duplicate the products.
+*/
+.range-section .bottle-line {
+  display: none !important;
+}
+
+/* ---------------------------------------------------------
+   HOME — SUSTAINABILITY
+   --------------------------------------------------------- */
+.sustainability-image {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(3,19,33,.04),
+      rgba(3,19,33,.02)
+    ),
+    url("/05_sustainability_landscape.jpg") center center / cover no-repeat !important;
+}
+
+/* ---------------------------------------------------------
+   HOME — FOR BUSINESS
+   --------------------------------------------------------- */
+.business-image {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(3,19,33,.58),
+      rgba(3,19,33,.12)
+    ),
+    url("/06_business_dining.jpg") center center / cover no-repeat !important;
+  background-position: center center !important;
+}
+
+/* Make the existing business glass treatment sit naturally
+   over the new dining photograph. */
+.business-glass {
+  z-index: 3;
+}
+
+/* ---------------------------------------------------------
+   INNER PAGE HEROES
+   --------------------------------------------------------- */
+
+/* Our Water */
+.page-hero.our-water-hero,
+.page-hero[data-page="our-water"] {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(3,19,33,.84),
+      rgba(3,19,33,.28)
+    ),
+    url("/02_our_water_landscape.jpg") !important;
+}
+
+/* Products */
+.page-hero.products-hero,
+.page-hero[data-page="products"] {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(3,19,33,.86),
+      rgba(3,19,33,.25)
+    ),
+    url("/04_products_range.jpg") !important;
+}
+
+/* Sustainability */
+.page-hero.sustainability-hero,
+.page-hero[data-page="sustainability"] {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(3,19,33,.86),
+      rgba(3,19,33,.24)
+    ),
+    url("/05_sustainability_landscape.jpg") !important;
+}
+
+/* ---------------------------------------------------------
+   MOBILE
+   --------------------------------------------------------- */
+@media (max-width: 650px) {
+
+  .home-hero-bg {
+    background-position: 64% center !important;
+  }
+
+  .origin-image {
+    min-height: 360px !important;
+    background-position: center center !important;
+  }
+
+  .promise-water {
+    width: 100% !important;
+    height: 65% !important;
+    bottom: 0 !important;
+    opacity: .45 !important;
+  }
+
+  .promise-section::after {
+    background:
+      linear-gradient(
+        180deg,
+        #031321 0%,
+        rgba(3,19,33,.92) 45%,
+        rgba(3,19,33,.42) 100%
+      );
+  }
+
+  .range-section {
+    min-height: 600px !important;
+    background:
+      linear-gradient(
+        180deg,
+        rgba(246,242,232,.98) 0%,
+        rgba(246,242,232,.76) 42%,
+        rgba(246,242,232,.12) 100%
+      ),
+      url("/04_products_range.jpg") center center / cover no-repeat !important;
+  }
+
+  .sustainability-image {
+    min-height: 380px !important;
+  }
+
+  .business-image {
+    min-height: 430px !important;
+  }
+}

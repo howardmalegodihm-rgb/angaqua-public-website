@@ -1041,3 +1041,44 @@
     flex-direction: column;
   }
 }
+
+
+/* =====================================================
+   ANGAQUA — MOBILE HERO IMAGE POSITIONING
+   Image anchored RIGHT-CENTRE
+   Text remains LEFT-ALIGNED
+   ===================================================== */
+
+@media screen and (max-width: 650px) {
+
+  .aligned-hero {
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* Keep the photograph anchored to the right */
+  .aligned-background {
+    background-position: right center !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+  }
+
+  /* Preserve the existing left-aligned wording */
+  .aligned-copy {
+    text-align: left !important;
+    position: relative;
+    z-index: 2;
+  }
+
+  .aligned-copy h1 {
+    text-align: left !important;
+  }
+
+  .aligned-copy p {
+    text-align: left !important;
+  }
+
+  .aligned-actions {
+    justify-content: flex-start !important;
+  }
+}

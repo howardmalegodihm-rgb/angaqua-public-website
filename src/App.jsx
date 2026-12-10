@@ -134,7 +134,7 @@ function Footer() {
 
         <div>
           <h3>Contact</h3>
-          <p><strong>Founder: Nommiselo Anga Yaphi</strong></p>
+          <p><strong>Founder: Anga</strong></p>
 
           <p>
             <Phone size={15} />
@@ -145,8 +145,8 @@ function Footer() {
 
           <p>
             <Mail size={15} />
-            <a href="mailto:anga.yaphi@gmail.com">
-              anga.yaphi@gmail.com
+            <a href="mailto:angaqua7@gmail.com">
+              angaqua7@gmail.com
             </a>
           </p>
 

@@ -60,7 +60,7 @@ export default function About() {
           <p>
             ANGAQUA was born out of a deeply personal journey. Following the
             passing of her beloved mother, Nontobeko Rose Yaphi, the founder,
-            Anga Yaphi, faced an unexpected trial during the funeral in her
+            Anga, faced an unexpected trial during the funeral in her
             home province of the Eastern Cape.
           </p>
           <p>
@@ -143,7 +143,7 @@ export default function About() {
       <section className="founder-strip">
         <div>
           <div className="eyebrow">THE FOUNDER</div>
-          <h2>Nommiselo Anga Yaphi</h2>
+          <h2>Anga</h2>
           <p>Founder, ANGAQUA (Pty) Ltd</p>
         </div>
         <Link className="light-link-button" to="/contact">

@@ -106,7 +106,7 @@ export default function Contact() {
 
           <div className="contact-detail-list">
             <a href="tel:+27625011892"><Phone /><span><small>PHONE</small>+27 62 501 1892</span></a>
-            <a href="mailto:anga.yaphi@gmail.com"><Mail /><span><small>EMAIL</small>anga.yaphi@gmail.com</span></a>
+            <a href="mailto:angaqua7@gmail.com"><Mail /><span><small>EMAIL</small>angaqua7@gmail.com</span></a>
             <div><MapPin /><span><small>LOCATION</small>Msikaba, Eastern Cape</span></div>
           </div>
 

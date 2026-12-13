@@ -13,7 +13,8 @@ import {
   X,
   MapPin,
   Mail,
-  Phone
+  Phone,
+  MessageCircle
 } from "lucide-react";
 
 import "./public-site.css";
@@ -145,8 +146,8 @@ function Footer() {
 
           <p>
             <Mail size={15} />
-            <a href="mailto:angaqua7@gmail.com">
-              angaqua7@gmail.com
+            <a href="mailto:angaqua8@gmail.com">
+              angaqua8@gmail.com
             </a>
           </p>
 
@@ -194,6 +195,17 @@ export default function App() {
       </Routes>
 
       <Footer />
+
+      <a
+        className="angaqua-whatsapp-float"
+        href="https://wa.me/27625011892?text=Hello%20ANGAQUA%2C%20I%20would%20like%20to%20make%20an%20enquiry."
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Chat with ANGAQUA on WhatsApp"
+      >
+        <MessageCircle size={21} />
+        <span>Chat on WhatsApp</span>
+      </a>
     </BrowserRouter>
   );
 }

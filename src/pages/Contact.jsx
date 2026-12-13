@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Mail, Phone, MapPin, Send, CheckCircle, AlertCircle, FileText } from "lucide-react";
+import { Mail, Phone, MapPin, Send, CheckCircle, AlertCircle, FileText, MessageCircle } from "lucide-react";
 import { api } from "../api";
 
 const contactInitial = {
@@ -106,7 +106,11 @@ export default function Contact() {
 
           <div className="contact-detail-list">
             <a href="tel:+27625011892"><Phone /><span><small>PHONE</small>+27 62 501 1892</span></a>
-            <a href="mailto:angaqua7@gmail.com"><Mail /><span><small>EMAIL</small>angaqua7@gmail.com</span></a>
+            <a href="mailto:angaqua8@gmail.com"><Mail /><span><small>EMAIL</small>angaqua8@gmail.com</span></a>
+            <a className="angaqua-whatsapp-contact" href="https://wa.me/27625011892?text=Hello%20ANGAQUA%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener noreferrer">
+              <MessageCircle size={20} />
+              <span>Chat with ANGAQUA on WhatsApp</span>
+            </a>
             <div><MapPin /><span><small>LOCATION</small>Msikaba, Eastern Cape</span></div>
           </div>
 
